@@ -1,5 +1,5 @@
 #### Web Build ####
-FROM node:24-alpine@sha256:44fce696f38ba8c987c4db89954051000bbd05ffd8d8659ba15ed4a8602e937f AS node-build
+FROM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 AS node-build
 WORKDIR /repo
 
 COPY src/Worms.Hub.Web/package.json src/Worms.Hub.Web/package-lock.json src/Worms.Hub.Web/
